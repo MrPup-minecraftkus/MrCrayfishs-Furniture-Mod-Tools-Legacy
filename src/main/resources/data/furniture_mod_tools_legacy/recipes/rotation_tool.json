@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "   ",
+    "A A",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "item": "furniture_mod_tools_legacy:rotation_tool"
+  }
+}

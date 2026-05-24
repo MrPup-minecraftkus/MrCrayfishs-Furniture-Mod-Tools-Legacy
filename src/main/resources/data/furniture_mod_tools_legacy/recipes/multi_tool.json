@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "furniture_mod_tools_legacy:break_tool"
+    },
+    "B": {
+      "item": "furniture_mod_tools_legacy:rotation_tool"
+    },
+    "C": {
+      "item": "minecraft:diamond"
+    },
+    "D": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "DDD",
+    "ACB",
+    "DDD"
+  ],
+  "result": {
+    "count": 1,
+    "item": "furniture_mod_tools_legacy:multi_tool"
+  }
+}
